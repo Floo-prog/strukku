@@ -1,0 +1,5 @@
+# Only needed for --backend transformers. Versions per official qvac-visionpsy2 README.
+transformers>=5.9
+torch>=2.4
+torchvision
+Pillow
